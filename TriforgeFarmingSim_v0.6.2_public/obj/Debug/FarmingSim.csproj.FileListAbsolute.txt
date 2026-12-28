@@ -1,0 +1,11 @@
+C:\Users\lange\Downloads\TriforgeFarmingSim\.triforge\Mods\FarmingSim\FarmingSim.dll
+C:\Users\lange\Downloads\TriforgeFarmingSim\.triforge\Mods\FarmingSim\FarmingSim.pdb
+C:\Users\lange\Downloads\TriforgeFarmingSim\obj\Debug\FarmingSim.csproj.AssemblyReference.cache
+C:\Users\lange\Downloads\TriforgeFarmingSim\obj\Debug\FarmingSim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lange\Downloads\TriforgeFarmingSim\obj\Debug\FarmingSim.AssemblyInfoInputs.cache
+C:\Users\lange\Downloads\TriforgeFarmingSim\obj\Debug\FarmingSim.AssemblyInfo.cs
+C:\Users\lange\Downloads\TriforgeFarmingSim\obj\Debug\FarmingSim.csproj.CoreCompileInputs.cache
+C:\Users\lange\Downloads\TriforgeFarmingSim\obj\Debug\FarmingSim.dll
+C:\Users\lange\Downloads\TriforgeFarmingSim\obj\Debug\refint\FarmingSim.dll
+C:\Users\lange\Downloads\TriforgeFarmingSim\obj\Debug\FarmingSim.pdb
+C:\Users\lange\Downloads\TriforgeFarmingSim\obj\Debug\ref\FarmingSim.dll
