@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Triforge": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Users\\lange\\Downloads\\TriforgeFarmingSim\\.triforge\\Game\\Triforge.exe",
+      "commandLineArgs": "--debug --panel --mods \"C:\\Users\\lange\\Downloads\\TriforgeFarmingSim\\.triforge\\Mods\" --build \"C:\\Users\\lange\\Downloads\\TriforgeFarmingSim\\FarmingSim.csproj\" --build-config Debug",
+      "workingDirectory": "C:\\Users\\lange\\Downloads\\TriforgeFarmingSim\\.triforge\\Game"
+    }
+  }
+}
